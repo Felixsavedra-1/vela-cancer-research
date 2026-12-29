@@ -1,17 +1,16 @@
 """
-Film the README GIF: choose a cancer, open its top gene, click the hotspot, read its score.
-Usage: python scripts/capture_demo_gif.py [--draft SHEET.png]
-Output: docs/demo.gif, or with --draft a quick contact sheet for checking the framing
+Film the README demo: choose a cancer, open its top gene, click the hotspot, read its score.
+Usage: python scripts/capture_demo.py [--draft SHEET.png]
+Output: docs/demo.webp, or with --draft a quick contact sheet for checking the framing
 
 The page clock advances exactly one frame at a time, so motion stays smooth however long a frame
 takes to draw. The camera is a moving crop of a high-resolution page, so close-ups stay sharp.
-Requires Playwright, Pillow, gifski and an internet connection.
+WebP rather than GIF: full colour, and about a third of the size at this resolution.
+Requires Playwright, Pillow and an internet connection.
 """
 
 import argparse
 import io
-import subprocess
-import tempfile
 import threading
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -21,13 +20,12 @@ from PIL import Image
 from playwright.sync_api import sync_playwright
 
 REPO = Path(__file__).resolve().parents[1]
-OUT = REPO / "docs" / "demo.gif"
+OUT = REPO / "docs" / "demo.webp"
 VIEW_W, VIEW_H = 1440, 700
-OUT_W, OUT_H = 1200, 546
-GIF_W = 1000
+OUT_W, OUT_H = 1680, 764   # twice the width GitHub shows it at, so it is sharp on Retina screens
 ASPECT = OUT_W / OUT_H
-FPS = 14
-QUALITY, MOTION_QUALITY = 75, 40   # keeps the file under 8 MB
+FPS = 20
+QUALITY = 70
 CSS_PLAYBACK_RATE = 0.35   # CSS transitions run on wall time; slow them to match capture speed
 FADE_FRAMES = 10           # crossfade from the last frame back to the first
 DRAFT_STEP = 9
@@ -77,7 +75,7 @@ class Film:
         x, y = min(max(x - w / 2, 0), VIEW_W - w), min(max(y - h / 2, 0), VIEW_H - h)
         left, top = int(x), int(y)
         clip = {"x": left, "y": top, "width": min(int(w) + 2, VIEW_W - left), "height": min(int(h) + 2, VIEW_H - top)}
-        shot = Image.open(io.BytesIO(self.page.screenshot(type="jpeg", quality=95, clip=clip)))
+        shot = Image.open(io.BytesIO(self.page.screenshot(type="jpeg", quality=100, clip=clip)))
         s = shot.width / clip["width"]
         box = ((x - left) * s, (y - top) * s, min((x - left + w) * s, shot.width), min((y - top + h) * s, shot.height))
         self.frames.append(shot.convert("RGB").resize((OUT_W, OUT_H), Image.LANCZOS, box=box))
@@ -195,7 +193,7 @@ def main() -> None:
     threading.Thread(target=server.serve_forever, daemon=True).start()
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--use-gl=angle", "--ignore-gpu-blocklist"])
-        page = browser.new_page(viewport={"width": VIEW_W, "height": VIEW_H}, device_scale_factor=2)
+        page = browser.new_page(viewport={"width": VIEW_W, "height": VIEW_H}, device_scale_factor=3)
         page.clock.install()
         page.goto(f"http://127.0.0.1:{server.server_port}/cancer-explorer.html?tour=0")
         page.wait_for_function("typeof loadedGene !== 'undefined' && loadedGene === 'TP53'", polling=100)
@@ -223,13 +221,8 @@ def main() -> None:
         return
     first, last = film.frames[0], film.frames[-1]
     frames = film.frames + [Image.blend(last, first, ease(i / (FADE_FRAMES + 1))) for i in range(1, FADE_FRAMES + 1)]
-    with tempfile.TemporaryDirectory(prefix="demogif_") as tmp:
-        paths = []
-        for i, f in enumerate(frames):
-            paths.append(f"{tmp}/f{i:04d}.png")
-            f.save(paths[-1], compress_level=1)
-        subprocess.run(["gifski", "--fps", str(FPS), "--width", str(GIF_W), "--quality", str(QUALITY),
-                        "--motion-quality", str(MOTION_QUALITY), "-o", str(OUT), *paths], check=True, capture_output=True)
+    frames[0].save(OUT, save_all=True, append_images=frames[1:], duration=round(1000 / FPS), loop=0,
+                   quality=QUALITY, method=4)
     print(f"{OUT}  ({OUT.stat().st_size / 1e6:.1f} MB)")
 
 

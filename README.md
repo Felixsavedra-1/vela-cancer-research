@@ -1,7 +1,7 @@
 # Vela Cancer Research
 
 <p align="center">
-  <img src="docs/demo.gif" width="100%" alt="The VELA dashboard with a turning 3D protein. Choosing pancreatic cancer lists its most mutated genes. KRAS opens in 3D, the camera closes in on the G12 mutation, and its priority score of 88.2 is broken down">
+  <img src="docs/demo.webp" width="100%" alt="The VELA dashboard with a turning 3D protein. Choosing pancreatic cancer lists its most mutated genes. KRAS opens in 3D, the camera closes in on the G12 mutation, and its priority score of 88.2 is broken down">
 </p>
 
 <p align="center">
@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://felixsavedra-1.github.io/vela-cancer-research/cancer-explorer.html"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/launch.webp"><img src="docs/launch-light.webp" width="83" alt="Launch the live page"></picture><br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/launch-text.svg"><img src="docs/launch-text-light.svg" width="220" alt="click to launch"></picture></a><br>
+  <a href="https://felixsavedra-1.github.io/vela-cancer-research/cancer-explorer.html"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/launch.webp"><img src="docs/launch-light.webp" width="71" alt="Launch the live page"></picture><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/launch-text.svg"><img src="docs/launch-text-light.svg" width="187" alt="click to launch"></picture></a><br>
   <sub>for research and education only</sub>
 </p>
 
