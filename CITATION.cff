@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-title: Cancer Protein Explorer
+title: Vela Cancer Research
 message: "If you use this tool, please cite it and the underlying data sources below."
 type: software
 authors:
   - family-names: Savedra
     given-names: Felix
-repository-code: "https://github.com/Felixsavedra-1/Cancer-Research-tool"
+repository-code: "https://github.com/Felixsavedra-1/vela-cancer-research"
 license: MIT
 version: 0.3.0
 references:

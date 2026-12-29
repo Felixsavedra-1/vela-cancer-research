@@ -156,6 +156,33 @@ recurrence, `flexibility`/`rigidity` are min-max normalised **per protein**.
 Treat LIGSITE druggability as "is there a pocket here, and roughly how big", not as a
 predicted binding affinity.
 
+## Browsing by cancer type
+
+`data/cancers.json` (built by `scripts/build_cancers.py`) backs the region and cancer-type menus.
+It holds two kinds of number, which are deliberately kept apart because they answer different
+questions.
+
+**Which genes are mutated in this tissue (cohort counts).** Every record in the cancerhotspots
+single-residue set carries `tumorTypeComposition`, a tissue-code to tumour-count map. Summing it
+per tissue gives, for one tissue, how many tumours in that cohort carried a recurrent mutation in
+each gene. Genes are then ranked per tissue and the top 8 are listed with their most-recurrent
+residues. These are counts from published sequencing studies, not population frequencies: the
+cohort is solid-tumour weighted, which is why genes such as JAK2 and NPM1 are absent, and why the
+leukemia list is shorter than a haematologist would expect.
+
+**How common the cancer is (population estimates).** New cases and deaths come from GLOBOCAN
+(IARC Global Cancer Observatory), world, both sexes, all ages, transcribed verbatim from the
+published fact sheet with its URL stored next to each figure. Head and neck is not a single row
+there, so it is summed over the subsites the sheet lists separately (lip and oral cavity,
+oropharynx, hypopharynx, nasopharynx, larynx, salivary glands) and the components are recorded in
+the JSON. A cancer type with no reliable line on the fact sheet carries no figures at all rather
+than an estimate.
+
+Tissue-to-region grouping is curated in `scripts/build_cancers.py`, and a cancer type needs at
+least 25 cohort tumours to be listed. `tests/test_cancers.py` checks the schema, the citations and
+a set of spot checks that must fall out of the data itself (lung to TP53, pancreas to KRAS,
+melanoma and thyroid to BRAF, breast to PIK3CA, kidney to VHL).
+
 ## Data sources
 
 | Data | Source | Reference |
@@ -167,3 +194,4 @@ predicted binding affinity.
 | Tractability + diseases | Open Targets | doi:10.1093/nar/gkac1046 |
 | Folding dynamics | ProDy (GNM/ANM) | doi:10.1093/bioinformatics/btr168 |
 | Druggable pockets | LIGSITE / fpocket | doi:10.1016/S1093-3263(98)00002-3 |
+| Worldwide incidence and mortality | GLOBOCAN, IARC Global Cancer Observatory | https://gco.iarc.who.int |

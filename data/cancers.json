@@ -1,0 +1,2656 @@
+{
+  "generated": "2026-12-28",
+  "hotspot_source": {
+    "name": "cancerhotspots.org",
+    "url": "https://www.cancerhotspots.org/api/hotspots/single",
+    "note": "Tumour counts are from the cancerhotspots curated cohort, not population incidence. The cohort is sequencing-study derived and weighted toward solid tumours.",
+    "hotspots": 1165
+  },
+  "incidence_source": {
+    "name": "GLOBOCAN 2024, IARC Global Cancer Observatory",
+    "scope": "World, both sexes, all ages, estimates for 2024",
+    "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf",
+    "released": "September 2026"
+  },
+  "regions": [
+    {
+      "id": "thorax",
+      "name": "Chest and lungs",
+      "types": [
+        {
+          "id": "lung",
+          "name": "Lung",
+          "tissue": "lung",
+          "blurb": "Cancer starting in the airways or lung tissue. The most diagnosed cancer in the world and the leading cause of cancer death.",
+          "mutations": 3880,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 1332,
+              "share": 0.3433,
+              "residues": [
+                "R273",
+                "R158",
+                "R248"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 673,
+              "share": 0.1735,
+              "residues": [
+                "G12",
+                "G13",
+                "Q61"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "EGFR",
+              "tumours": 484,
+              "share": 0.1247,
+              "residues": [
+                "745-759",
+                "L858",
+                "T790"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 152,
+              "share": 0.0392,
+              "residues": [
+                "E545",
+                "E542",
+                "H1047"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "STK11",
+              "tumours": 136,
+              "share": 0.0351,
+              "residues": [
+                "E223",
+                "X155",
+                "X245"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "BRAF",
+              "tumours": 103,
+              "share": 0.0265,
+              "residues": [
+                "V600",
+                "G469",
+                "G466"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CDKN2A",
+              "tumours": 75,
+              "share": 0.0193,
+              "residues": [
+                "H83",
+                "R80",
+                "D108"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "NFE2L2",
+              "tumours": 72,
+              "share": 0.0186,
+              "residues": [
+                "R34",
+                "E79",
+                "D29"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Lung",
+            "cases": 2637005,
+            "deaths": 1861839,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestive",
+      "name": "Digestive tract",
+      "types": [
+        {
+          "id": "colorectal",
+          "name": "Colorectal (bowel)",
+          "tissue": "bowel",
+          "blurb": "Cancer of the colon or rectum. Often begins as a polyp, which is why screening catches it early.",
+          "mutations": 3729,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 987,
+              "share": 0.2647,
+              "residues": [
+                "R175",
+                "R273",
+                "R248"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 745,
+              "share": 0.1998,
+              "residues": [
+                "G12",
+                "G13",
+                "A146"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 347,
+              "share": 0.0931,
+              "residues": [
+                "E545",
+                "H1047",
+                "E542"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "APC",
+              "tumours": 259,
+              "share": 0.0695,
+              "residues": [
+                "R213",
+                "Q1367",
+                "Q1378"
+              ],
+              "featured": false,
+              "structure": false,
+              "note": "AlphaFold DB has no model for APC (2,843 residues), so it cannot be shown in 3D."
+            },
+            {
+              "gene": "FBXW7",
+              "tumours": 148,
+              "share": 0.0397,
+              "residues": [
+                "R465",
+                "R505",
+                "R479"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "BRAF",
+              "tumours": 143,
+              "share": 0.0383,
+              "residues": [
+                "V600",
+                "D594",
+                "G469"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "SMAD4",
+              "tumours": 142,
+              "share": 0.0381,
+              "residues": [
+                "R361",
+                "D537",
+                "P356"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "NRAS",
+              "tumours": 76,
+              "share": 0.0204,
+              "residues": [
+                "Q61",
+                "G12",
+                "G13"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Colorectum",
+            "cases": 2041007,
+            "deaths": 917895,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        },
+        {
+          "id": "stomach",
+          "name": "Stomach",
+          "tissue": "stomach",
+          "blurb": "Cancer of the stomach lining. Chronic Helicobacter pylori infection is the largest risk factor worldwide.",
+          "mutations": 1694,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 759,
+              "share": 0.4481,
+              "residues": [
+                "R273",
+                "R248",
+                "R175"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 127,
+              "share": 0.075,
+              "residues": [
+                "E545",
+                "H1047",
+                "E542"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 75,
+              "share": 0.0443,
+              "residues": [
+                "G12",
+                "G13",
+                "A146"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "SMAD4",
+              "tumours": 63,
+              "share": 0.0372,
+              "residues": [
+                "R361",
+                "G386",
+                "D351"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CDKN2A",
+              "tumours": 49,
+              "share": 0.0289,
+              "residues": [
+                "R80",
+                "R58",
+                "H83"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "RHOA",
+              "tumours": 45,
+              "share": 0.0266,
+              "residues": [
+                "Y42",
+                "R5",
+                "L57"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "ERBB2",
+              "tumours": 43,
+              "share": 0.0254,
+              "residues": [
+                "S310",
+                "R678",
+                "D769"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "FBXW7",
+              "tumours": 42,
+              "share": 0.0248,
+              "residues": [
+                "R465",
+                "R505",
+                "R479"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Stomach",
+            "cases": 980286,
+            "deaths": 641554,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        },
+        {
+          "id": "pancreas",
+          "name": "Pancreatic",
+          "tissue": "pancreas",
+          "blurb": "Cancer of the pancreas, the organ behind the stomach that makes digestive enzymes and insulin. Usually found late.",
+          "mutations": 1649,
+          "genes": [
+            {
+              "gene": "KRAS",
+              "tumours": 822,
+              "share": 0.4985,
+              "residues": [
+                "G12",
+                "Q61",
+                "G13"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "TP53",
+              "tumours": 475,
+              "share": 0.2881,
+              "residues": [
+                "R175",
+                "R248",
+                "R273"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "SMAD4",
+              "tumours": 63,
+              "share": 0.0382,
+              "residues": [
+                "R361",
+                "D537",
+                "G386"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CDKN2A",
+              "tumours": 56,
+              "share": 0.034,
+              "residues": [
+                "R80",
+                "H83",
+                "R58"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "GNAS",
+              "tumours": 36,
+              "share": 0.0218,
+              "residues": [
+                "R201",
+                "R160"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 21,
+              "share": 0.0127,
+              "residues": [
+                "H1047",
+                "E545",
+                "E542"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CTNNB1",
+              "tumours": 15,
+              "share": 0.0091,
+              "residues": [
+                "S45",
+                "S37",
+                "D32"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "BRAF",
+              "tumours": 13,
+              "share": 0.0079,
+              "residues": [
+                "V600",
+                "486-494"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Pancreas",
+            "cases": 531318,
+            "deaths": 490786,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        },
+        {
+          "id": "liver",
+          "name": "Liver",
+          "tissue": "liver",
+          "blurb": "Cancer starting in liver cells, most often on a background of hepatitis infection or long-term liver damage.",
+          "mutations": 405,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 161,
+              "share": 0.3975,
+              "residues": [
+                "R249",
+                "Y220",
+                "H193"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CTNNB1",
+              "tumours": 136,
+              "share": 0.3358,
+              "residues": [
+                "D32",
+                "S33",
+                "T41"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "NFE2L2",
+              "tumours": 18,
+              "share": 0.0444,
+              "residues": [
+                "E82",
+                "E79",
+                "G81"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 8,
+              "share": 0.0198,
+              "residues": [
+                "H1047",
+                "E545",
+                "E542"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "RB1",
+              "tumours": 7,
+              "share": 0.0173,
+              "residues": [
+                "X500",
+                "R552",
+                "X445"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "GNAS",
+              "tumours": 5,
+              "share": 0.0123,
+              "residues": [
+                "R201",
+                "Q227"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CDKN2A",
+              "tumours": 5,
+              "share": 0.0123,
+              "residues": [
+                "X51",
+                "H83",
+                "E120"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "SF3B1",
+              "tumours": 5,
+              "share": 0.0123,
+              "residues": [
+                "K741",
+                "K666",
+                "Y623"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Liver",
+            "cases": 843045,
+            "deaths": 732489,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        },
+        {
+          "id": "biliary",
+          "name": "Bile duct and gallbladder",
+          "tissue": "biliary_tract",
+          "blurb": "Cancer of the ducts that carry bile from the liver, or of the gallbladder itself.",
+          "mutations": 320,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 68,
+              "share": 0.2125,
+              "residues": [
+                "R175",
+                "R273",
+                "S241"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "IDH1",
+              "tumours": 57,
+              "share": 0.1781,
+              "residues": [
+                "R132"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 35,
+              "share": 0.1094,
+              "residues": [
+                "G12",
+                "Q61",
+                "G13"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 21,
+              "share": 0.0656,
+              "residues": [
+                "E545",
+                "H1047",
+                "E542"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "SMAD4",
+              "tumours": 17,
+              "share": 0.0531,
+              "residues": [
+                "R361",
+                "E526",
+                "D351"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "IDH2",
+              "tumours": 9,
+              "share": 0.0281,
+              "residues": [
+                "R172"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CDKN2A",
+              "tumours": 9,
+              "share": 0.0281,
+              "residues": [
+                "H83",
+                "D84",
+                "R80"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "NRAS",
+              "tumours": 8,
+              "share": 0.025,
+              "residues": [
+                "Q61",
+                "G13",
+                "G12"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Gallbladder",
+            "cases": 126384,
+            "deaths": 92029,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        },
+        {
+          "id": "ampulla",
+          "name": "Ampulla of Vater",
+          "tissue": "ampulla_of_vater",
+          "blurb": "A rare cancer where the bile and pancreatic ducts meet the small intestine.",
+          "mutations": 43,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 13,
+              "share": 0.3023,
+              "residues": [
+                "R248",
+                "R273",
+                "G245"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 12,
+              "share": 0.2791,
+              "residues": [
+                "G12",
+                "Q61",
+                "G13"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CTNNB1",
+              "tumours": 4,
+              "share": 0.093,
+              "residues": [
+                "T41",
+                "S45"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "SMAD4",
+              "tumours": 3,
+              "share": 0.0698,
+              "residues": [
+                "R361",
+                "G352",
+                "A118"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 2,
+              "share": 0.0465,
+              "residues": [
+                "E542",
+                "G118"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "ERBB2",
+              "tumours": 2,
+              "share": 0.0465,
+              "residues": [
+                "L755",
+                "V777"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "GNAS",
+              "tumours": 1,
+              "share": 0.0233,
+              "residues": [
+                "R201"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CDKN2A",
+              "tumours": 1,
+              "share": 0.0233,
+              "residues": [
+                "R58"
+              ],
+              "featured": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blood",
+      "name": "Blood, marrow and lymph",
+      "types": [
+        {
+          "id": "lymphoma",
+          "name": "Lymphoma",
+          "tissue": "lymph",
+          "blurb": "Cancer of lymphocytes, the immune cells that patrol the lymph nodes.",
+          "mutations": 541,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 65,
+              "share": 0.1201,
+              "residues": [
+                "R248",
+                "C176",
+                "R273"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIM1",
+              "tumours": 45,
+              "share": 0.0832,
+              "residues": [
+                "S97",
+                "G28",
+                "K24"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CREBBP",
+              "tumours": 34,
+              "share": 0.0628,
+              "residues": [
+                "Y1503",
+                "1680",
+                "R1446"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "BCL2",
+              "tumours": 29,
+              "share": 0.0536,
+              "residues": [
+                "A131",
+                "K22",
+                "G33"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "MYD88",
+              "tumours": 26,
+              "share": 0.0481,
+              "residues": [
+                "L265",
+                "S243",
+                "M232"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "EZH2",
+              "tumours": 25,
+              "share": 0.0462,
+              "residues": [
+                "Y646",
+                "K665"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "RHOA",
+              "tumours": 25,
+              "share": 0.0462,
+              "residues": [
+                "G17",
+                "R5",
+                "L69"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CARD11",
+              "tumours": 22,
+              "share": 0.0407,
+              "residues": [
+                "K215",
+                "L251",
+                "D357"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Non-Hodgkin lymphoma",
+            "cases": 562793,
+            "deaths": 234903,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        },
+        {
+          "id": "leukemia",
+          "name": "Leukemia (blood and marrow)",
+          "tissue": "blood",
+          "blurb": "Cancer of blood-forming cells in the bone marrow, which crowds out healthy blood cells.",
+          "mutations": 473,
+          "genes": [
+            {
+              "gene": "NRAS",
+              "tumours": 61,
+              "share": 0.129,
+              "residues": [
+                "Q61",
+                "G13",
+                "G12"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 58,
+              "share": 0.1226,
+              "residues": [
+                "Q61",
+                "G12",
+                "G13"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "TP53",
+              "tumours": 54,
+              "share": 0.1142,
+              "residues": [
+                "R273",
+                "R248",
+                "I195"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "FLT3",
+              "tumours": 44,
+              "share": 0.093,
+              "residues": [
+                "578-613",
+                "D835"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "SF3B1",
+              "tumours": 33,
+              "share": 0.0698,
+              "residues": [
+                "K700",
+                "G742",
+                "N626"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "DNMT3A",
+              "tumours": 30,
+              "share": 0.0634,
+              "residues": [
+                "R882"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "BRAF",
+              "tumours": 26,
+              "share": 0.055,
+              "residues": [
+                "V600",
+                "G466",
+                "G469"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "IDH1",
+              "tumours": 23,
+              "share": 0.0486,
+              "residues": [
+                "R132"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Leukaemia",
+            "cases": 495113,
+            "deaths": 292234,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        },
+        {
+          "id": "thymoma",
+          "name": "Thymoma",
+          "tissue": "thymus",
+          "blurb": "A rare tumour of the thymus, the small immune organ behind the breastbone.",
+          "mutations": 105,
+          "genes": [
+            {
+              "gene": "GTF2I",
+              "tumours": 68,
+              "share": 0.6476,
+              "residues": [
+                "L424"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "TP53",
+              "tumours": 8,
+              "share": 0.0762,
+              "residues": [
+                "R282",
+                "R248",
+                "R273"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "HRAS",
+              "tumours": 7,
+              "share": 0.0667,
+              "residues": [
+                "G13",
+                "K117",
+                "Q61"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "NRAS",
+              "tumours": 3,
+              "share": 0.0286,
+              "residues": [
+                "Q61"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "SMARCA4",
+              "tumours": 3,
+              "share": 0.0286,
+              "residues": [
+                "T910",
+                "R973",
+                "R1157"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 2,
+              "share": 0.019,
+              "residues": [
+                "G12"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CDKN2A",
+              "tumours": 2,
+              "share": 0.019,
+              "residues": [
+                "R80",
+                "S12"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KIT",
+              "tumours": 2,
+              "share": 0.019,
+              "residues": [
+                "V559",
+                "W557"
+              ],
+              "featured": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skin",
+      "name": "Skin",
+      "types": [
+        {
+          "id": "melanoma",
+          "name": "Melanoma and skin",
+          "tissue": "skin",
+          "blurb": "Cancer of pigment-making skin cells. Most cases trace back to ultraviolet damage.",
+          "mutations": 1849,
+          "genes": [
+            {
+              "gene": "BRAF",
+              "tumours": 404,
+              "share": 0.2185,
+              "residues": [
+                "V600",
+                "G469",
+                "K601"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "TP53",
+              "tumours": 275,
+              "share": 0.1487,
+              "residues": [
+                "R248",
+                "R213",
+                "P278"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "NRAS",
+              "tumours": 208,
+              "share": 0.1125,
+              "residues": [
+                "Q61",
+                "G12",
+                "G13"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CDKN2A",
+              "tumours": 117,
+              "share": 0.0633,
+              "residues": [
+                "P114",
+                "R80",
+                "R58"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "RAC1",
+              "tumours": 44,
+              "share": 0.0238,
+              "residues": [
+                "P29",
+                "N111",
+                "P34"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PTEN",
+              "tumours": 36,
+              "share": 0.0195,
+              "residues": [
+                "P38",
+                "R130",
+                "C105"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "MAP2K1",
+              "tumours": 35,
+              "share": 0.0189,
+              "residues": [
+                "P124",
+                "E203",
+                "99-107"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CTNNB1",
+              "tumours": 33,
+              "share": 0.0178,
+              "residues": [
+                "S45",
+                "T41",
+                "G34"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Melanoma of skin",
+            "cases": 337969,
+            "deaths": 58398,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "neuro",
+      "name": "Brain and nervous system",
+      "types": [
+        {
+          "id": "brain",
+          "name": "Brain and central nervous system",
+          "tissue": "brain",
+          "blurb": "Tumours of the brain and spinal cord, including gliomas, which arise from the brain's support cells.",
+          "mutations": 2382,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 652,
+              "share": 0.2737,
+              "residues": [
+                "R273",
+                "R248",
+                "R175"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "IDH1",
+              "tumours": 612,
+              "share": 0.2569,
+              "residues": [
+                "R132"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "EGFR",
+              "tumours": 168,
+              "share": 0.0705,
+              "residues": [
+                "A289",
+                "G598",
+                "R108"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 157,
+              "share": 0.0659,
+              "residues": [
+                "H1047",
+                "E545",
+                "M1043"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PTEN",
+              "tumours": 121,
+              "share": 0.0508,
+              "residues": [
+                "R130",
+                "R233",
+                "R173"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3R1",
+              "tumours": 75,
+              "share": 0.0315,
+              "residues": [
+                "439-470",
+                "G376",
+                "558-582"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CIC",
+              "tumours": 72,
+              "share": 0.0302,
+              "residues": [
+                "R215",
+                "R202",
+                "R1512"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PTPN11",
+              "tumours": 45,
+              "share": 0.0189,
+              "residues": [
+                "A72",
+                "E76",
+                "E69"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Brain and central nervous system",
+            "cases": 324095,
+            "deaths": 248964,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urinary",
+      "name": "Kidney and urinary tract",
+      "types": [
+        {
+          "id": "bladder",
+          "name": "Bladder and urothelial",
+          "tissue": "bladder",
+          "blurb": "Cancer of the bladder lining, strongly linked to smoking and some industrial chemicals.",
+          "mutations": 1693,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 394,
+              "share": 0.2327,
+              "residues": [
+                "R248",
+                "R280",
+                "E285"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 203,
+              "share": 0.1199,
+              "residues": [
+                "E545",
+                "E542",
+                "H1047"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "FGFR3",
+              "tumours": 181,
+              "share": 0.1069,
+              "residues": [
+                "S249",
+                "Y373",
+                "R248"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "ERBB2",
+              "tumours": 97,
+              "share": 0.0573,
+              "residues": [
+                "S310",
+                "R678",
+                "D277"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "ERBB3",
+              "tumours": 61,
+              "share": 0.036,
+              "residues": [
+                "V104",
+                "E332",
+                "M91"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "ERCC2",
+              "tumours": 51,
+              "share": 0.0301,
+              "residues": [
+                "N238",
+                "T484",
+                "S246"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 50,
+              "share": 0.0295,
+              "residues": [
+                "G12",
+                "Q61",
+                "G13"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "HRAS",
+              "tumours": 44,
+              "share": 0.026,
+              "residues": [
+                "Q61",
+                "G13",
+                "G12"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Bladder",
+            "cases": 635264,
+            "deaths": 227626,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        },
+        {
+          "id": "kidney",
+          "name": "Kidney",
+          "tissue": "kidney",
+          "blurb": "Cancer of the kidney, most often clear cell renal carcinoma.",
+          "mutations": 551,
+          "genes": [
+            {
+              "gene": "VHL",
+              "tumours": 194,
+              "share": 0.3521,
+              "residues": [
+                "X114",
+                "S65",
+                "X155"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "TP53",
+              "tumours": 95,
+              "share": 0.1724,
+              "residues": [
+                "R213",
+                "R273",
+                "C135"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "MTOR",
+              "tumours": 39,
+              "share": 0.0708,
+              "residues": [
+                "T1977",
+                "F1888",
+                "L2427"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 30,
+              "share": 0.0544,
+              "residues": [
+                "E545",
+                "E542",
+                "H1047"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "MET",
+              "tumours": 21,
+              "share": 0.0381,
+              "residues": [
+                "V1070",
+                "M1250",
+                "F1200"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "NFE2L2",
+              "tumours": 17,
+              "share": 0.0309,
+              "residues": [
+                "G81",
+                "D29",
+                "E82"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PTEN",
+              "tumours": 16,
+              "share": 0.029,
+              "residues": [
+                "R130",
+                "X343",
+                "D24"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PBRM1",
+              "tumours": 11,
+              "share": 0.02,
+              "residues": [
+                "R1160",
+                "X856",
+                "R710"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Kidney",
+            "cases": 442570,
+            "deaths": 144871,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "breast_gyn",
+      "name": "Breast and gynaecological",
+      "types": [
+        {
+          "id": "breast",
+          "name": "Breast",
+          "tissue": "breast",
+          "blurb": "Cancer of the breast tissue. The most diagnosed cancer in women worldwide.",
+          "mutations": 2375,
+          "genes": [
+            {
+              "gene": "PIK3CA",
+              "tumours": 884,
+              "share": 0.3722,
+              "residues": [
+                "H1047",
+                "E545",
+                "E542"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "TP53",
+              "tumours": 681,
+              "share": 0.2867,
+              "residues": [
+                "R273",
+                "R248",
+                "R175"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "ESR1",
+              "tumours": 109,
+              "share": 0.0459,
+              "residues": [
+                "D538",
+                "Y537",
+                "E380"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "AKT1",
+              "tumours": 89,
+              "share": 0.0375,
+              "residues": [
+                "E17",
+                "L52",
+                "Q79"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "ERBB2",
+              "tumours": 65,
+              "share": 0.0274,
+              "residues": [
+                "L755",
+                "S310",
+                "V777"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PTEN",
+              "tumours": 59,
+              "share": 0.0248,
+              "residues": [
+                "R130",
+                "X70",
+                "D92"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "FOXA1",
+              "tumours": 40,
+              "share": 0.0168,
+              "residues": [
+                "I176",
+                "S250",
+                "249-409"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CDH1",
+              "tumours": 38,
+              "share": 0.016,
+              "residues": [
+                "Q23",
+                "X278",
+                "R335"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Breast",
+            "cases": 2434087,
+            "deaths": 693660,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        },
+        {
+          "id": "uterus",
+          "name": "Uterine (endometrial)",
+          "tissue": "uterus",
+          "blurb": "Cancer of the lining of the womb.",
+          "mutations": 1631,
+          "genes": [
+            {
+              "gene": "PIK3CA",
+              "tumours": 282,
+              "share": 0.1729,
+              "residues": [
+                "H1047",
+                "E545",
+                "R88"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "TP53",
+              "tumours": 251,
+              "share": 0.1539,
+              "residues": [
+                "R248",
+                "R273",
+                "R175"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PTEN",
+              "tumours": 185,
+              "share": 0.1134,
+              "residues": [
+                "R130",
+                "R233",
+                "R173"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 100,
+              "share": 0.0613,
+              "residues": [
+                "G12",
+                "G13",
+                "Q61"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CTNNB1",
+              "tumours": 99,
+              "share": 0.0607,
+              "residues": [
+                "S37",
+                "S33",
+                "D32"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "FBXW7",
+              "tumours": 80,
+              "share": 0.049,
+              "residues": [
+                "R465",
+                "R505",
+                "R479"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3R1",
+              "tumours": 77,
+              "share": 0.0472,
+              "residues": [
+                "439-470",
+                "558-582",
+                "R348"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PPP2R1A",
+              "tumours": 51,
+              "share": 0.0313,
+              "residues": [
+                "P179",
+                "R183",
+                "S256"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Corpus uteri",
+            "cases": 434620,
+            "deaths": 100680,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        },
+        {
+          "id": "ovary",
+          "name": "Ovarian",
+          "tissue": "ovary",
+          "blurb": "Cancer of the ovaries, often diagnosed after it has spread because early symptoms are vague.",
+          "mutations": 615,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 458,
+              "share": 0.7447,
+              "residues": [
+                "R273",
+                "R248",
+                "R175"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 26,
+              "share": 0.0423,
+              "residues": [
+                "G12",
+                "G13"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 25,
+              "share": 0.0407,
+              "residues": [
+                "H1047",
+                "E545",
+                "E542"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "FOXL2",
+              "tumours": 12,
+              "share": 0.0195,
+              "residues": [
+                "C134"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PTEN",
+              "tumours": 10,
+              "share": 0.0163,
+              "residues": [
+                "R130",
+                "R233",
+                "R173"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PPP2R1A",
+              "tumours": 8,
+              "share": 0.013,
+              "residues": [
+                "R183",
+                "P179",
+                "S256"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CTNNB1",
+              "tumours": 7,
+              "share": 0.0114,
+              "residues": [
+                "S33",
+                "S37",
+                "D32"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "NRAS",
+              "tumours": 6,
+              "share": 0.0098,
+              "residues": [
+                "Q61",
+                "G12"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Ovary",
+            "cases": 330731,
+            "deaths": 203850,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        },
+        {
+          "id": "cervix",
+          "name": "Cervical",
+          "tissue": "cervix",
+          "blurb": "Cancer of the neck of the womb, nearly always caused by persistent HPV infection and preventable by vaccination.",
+          "mutations": 235,
+          "genes": [
+            {
+              "gene": "PIK3CA",
+              "tumours": 69,
+              "share": 0.2936,
+              "residues": [
+                "E545",
+                "E542",
+                "H1047"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 20,
+              "share": 0.0851,
+              "residues": [
+                "G12",
+                "G13",
+                "A146"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "FBXW7",
+              "tumours": 17,
+              "share": 0.0723,
+              "residues": [
+                "R465",
+                "R505",
+                "R479"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "TP53",
+              "tumours": 16,
+              "share": 0.0681,
+              "residues": [
+                "E285",
+                "R175",
+                "G245"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PTEN",
+              "tumours": 10,
+              "share": 0.0426,
+              "residues": [
+                "R130",
+                "R233",
+                "X343"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "ERBB2",
+              "tumours": 9,
+              "share": 0.0383,
+              "residues": [
+                "S310",
+                "D769",
+                "G660"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "NFE2L2",
+              "tumours": 8,
+              "share": 0.034,
+              "residues": [
+                "D29",
+                "E79",
+                "R34"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "ERBB3",
+              "tumours": 7,
+              "share": 0.0298,
+              "residues": [
+                "V104",
+                "G284",
+                "E332"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Cervix uteri",
+            "cases": 604196,
+            "deaths": 279583,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "head_neck",
+      "name": "Head, neck and thyroid",
+      "types": [
+        {
+          "id": "head_neck",
+          "name": "Head and neck",
+          "tissue": "head_neck",
+          "blurb": "Cancers of the mouth, throat, voice box and nearby structures. Tobacco, alcohol and HPV are the main drivers.",
+          "mutations": 1115,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 496,
+              "share": 0.4448,
+              "residues": [
+                "R273",
+                "R248",
+                "R175"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 144,
+              "share": 0.1291,
+              "residues": [
+                "E545",
+                "E542",
+                "H1047"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CDKN2A",
+              "tumours": 103,
+              "share": 0.0924,
+              "residues": [
+                "R80",
+                "W110",
+                "R58"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "HRAS",
+              "tumours": 46,
+              "share": 0.0413,
+              "residues": [
+                "G12",
+                "G13",
+                "Q61"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "NFE2L2",
+              "tumours": 34,
+              "share": 0.0305,
+              "residues": [
+                "E79",
+                "R34",
+                "D29"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "FBXW7",
+              "tumours": 26,
+              "share": 0.0233,
+              "residues": [
+                "R505",
+                "R479",
+                "R465"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CASP8",
+              "tumours": 15,
+              "share": 0.0135,
+              "residues": [
+                "R292",
+                "R491",
+                "X243"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PTEN",
+              "tumours": 14,
+              "share": 0.0126,
+              "residues": [
+                "R130",
+                "R335",
+                "Q171"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Head and neck (sum of listed subsites)",
+            "cases": 1020472,
+            "deaths": 475065,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf",
+            "components": [
+              "Lip, oral cavity",
+              "Oropharynx",
+              "Hypopharynx",
+              "Nasopharynx",
+              "Larynx",
+              "Salivary glands"
+            ]
+          }
+        },
+        {
+          "id": "thyroid",
+          "name": "Thyroid",
+          "tissue": "thyroid",
+          "blurb": "Cancer of the thyroid, the hormone gland in the neck. Most types grow slowly and are highly treatable.",
+          "mutations": 554,
+          "genes": [
+            {
+              "gene": "BRAF",
+              "tumours": 323,
+              "share": 0.583,
+              "residues": [
+                "V600",
+                "K601",
+                "592-604"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "NRAS",
+              "tumours": 71,
+              "share": 0.1282,
+              "residues": [
+                "Q61"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "TP53",
+              "tumours": 35,
+              "share": 0.0632,
+              "residues": [
+                "R273",
+                "R213",
+                "R175"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "HRAS",
+              "tumours": 22,
+              "share": 0.0397,
+              "residues": [
+                "Q61"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 17,
+              "share": 0.0307,
+              "residues": [
+                "H1047",
+                "E545",
+                "M1043"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "EIF1AX",
+              "tumours": 16,
+              "share": 0.0289,
+              "residues": [
+                "X113",
+                "G9",
+                "G8"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 13,
+              "share": 0.0235,
+              "residues": [
+                "Q61",
+                "G12",
+                "G60"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PTEN",
+              "tumours": 10,
+              "share": 0.0181,
+              "residues": [
+                "X70",
+                "R130",
+                "R233"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Thyroid",
+            "cases": 959281,
+            "deaths": 48070,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "male",
+      "name": "Male reproductive",
+      "types": [
+        {
+          "id": "prostate",
+          "name": "Prostate",
+          "tissue": "prostate",
+          "blurb": "Cancer of the prostate gland. Many cases grow slowly enough to be monitored rather than treated immediately.",
+          "mutations": 811,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 242,
+              "share": 0.2984,
+              "residues": [
+                "R273",
+                "R248",
+                "R175"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "SPOP",
+              "tumours": 133,
+              "share": 0.164,
+              "residues": [
+                "F133",
+                "F102",
+                "W131"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "FOXA1",
+              "tumours": 73,
+              "share": 0.09,
+              "residues": [
+                "249-409",
+                "F266",
+                "R261"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "AR",
+              "tumours": 56,
+              "share": 0.0691,
+              "residues": [
+                "L702",
+                "H875",
+                "T878"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 45,
+              "share": 0.0555,
+              "residues": [
+                "E545",
+                "H1047",
+                "E542"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CTNNB1",
+              "tumours": 41,
+              "share": 0.0506,
+              "residues": [
+                "T41",
+                "D32",
+                "S33"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PTEN",
+              "tumours": 25,
+              "share": 0.0308,
+              "residues": [
+                "R130",
+                "R233",
+                "R173"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "MED12",
+              "tumours": 18,
+              "share": 0.0222,
+              "residues": [
+                "L1224",
+                "V1223",
+                "G44"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Prostate",
+            "cases": 1546112,
+            "deaths": 419849,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        },
+        {
+          "id": "testis",
+          "name": "Testicular",
+          "tissue": "testis",
+          "blurb": "Cancer of the testicle. Most common in younger men and usually curable.",
+          "mutations": 124,
+          "genes": [
+            {
+              "gene": "KIT",
+              "tumours": 39,
+              "share": 0.3145,
+              "residues": [
+                "D816",
+                "N822",
+                "W557"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 32,
+              "share": 0.2581,
+              "residues": [
+                "G12",
+                "Q61",
+                "A146"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "NRAS",
+              "tumours": 14,
+              "share": 0.1129,
+              "residues": [
+                "Q61",
+                "G12",
+                "G13"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "RAC1",
+              "tumours": 8,
+              "share": 0.0645,
+              "residues": [
+                "G12",
+                "P34",
+                "Q61"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 5,
+              "share": 0.0403,
+              "residues": [
+                "E545",
+                "E542",
+                "N345"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "EZH2",
+              "tumours": 3,
+              "share": 0.0242,
+              "residues": [
+                "K515"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "TP53",
+              "tumours": 3,
+              "share": 0.0242,
+              "residues": [
+                "G105",
+                "X32",
+                "191-206"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "RHEB",
+              "tumours": 2,
+              "share": 0.0161,
+              "residues": [
+                "Y35"
+              ],
+              "featured": true
+            }
+          ],
+          "globocan": {
+            "site": "Testis",
+            "cases": 70714,
+            "deaths": 9240,
+            "source": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "other_sites",
+      "name": "Eye, bone, soft tissue and endocrine",
+      "types": [
+        {
+          "id": "soft_tissue",
+          "name": "Soft tissue",
+          "tissue": "soft_tissue",
+          "blurb": "Sarcomas and related tumours of muscle, fat, nerve sheath and connective tissue, including GIST in the gut wall.",
+          "mutations": 414,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 152,
+              "share": 0.3671,
+              "residues": [
+                "R175",
+                "R248",
+                "R213"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KIT",
+              "tumours": 94,
+              "share": 0.2271,
+              "residues": [
+                "550-580",
+                "V559",
+                "V654"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 23,
+              "share": 0.0556,
+              "residues": [
+                "H1047",
+                "E542",
+                "Q546"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PTEN",
+              "tumours": 14,
+              "share": 0.0338,
+              "residues": [
+                "R130",
+                "R173",
+                "G132"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "NRAS",
+              "tumours": 12,
+              "share": 0.029,
+              "residues": [
+                "Q61",
+                "G13"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 12,
+              "share": 0.029,
+              "residues": [
+                "G12",
+                "G13",
+                "Q61"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "RB1",
+              "tumours": 11,
+              "share": 0.0266,
+              "residues": [
+                "R445",
+                "X405",
+                "X500"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PDGFRA",
+              "tumours": 10,
+              "share": 0.0242,
+              "residues": [
+                "D842",
+                "N659"
+              ],
+              "featured": true
+            }
+          ]
+        },
+        {
+          "id": "eye",
+          "name": "Eye (uveal melanoma)",
+          "tissue": "eye",
+          "blurb": "Melanoma arising inside the eye. It is genetically distinct from skin melanoma.",
+          "mutations": 170,
+          "genes": [
+            {
+              "gene": "GNAQ",
+              "tumours": 64,
+              "share": 0.3765,
+              "residues": [
+                "Q209",
+                "R183",
+                "G48"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "GNA11",
+              "tumours": 53,
+              "share": 0.3118,
+              "residues": [
+                "Q209",
+                "R183"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "SF3B1",
+              "tumours": 29,
+              "share": 0.1706,
+              "residues": [
+                "R625",
+                "K666"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "EIF1AX",
+              "tumours": 12,
+              "share": 0.0706,
+              "residues": [
+                "G9",
+                "G15",
+                "G6"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CYSLTR2",
+              "tumours": 3,
+              "share": 0.0176,
+              "residues": [
+                "L129"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "RB1",
+              "tumours": 2,
+              "share": 0.0118,
+              "residues": [
+                "R579",
+                "X702"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "SRSF2",
+              "tumours": 2,
+              "share": 0.0118,
+              "residues": [
+                "92-117"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "FBXW7",
+              "tumours": 1,
+              "share": 0.0059,
+              "residues": [
+                "R479"
+              ],
+              "featured": true
+            }
+          ]
+        },
+        {
+          "id": "adrenal",
+          "name": "Adrenal gland",
+          "tissue": "adrenal_gland",
+          "blurb": "Tumours of the adrenal glands, which sit above the kidneys and make stress and salt-balance hormones.",
+          "mutations": 85,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 20,
+              "share": 0.2353,
+              "residues": [
+                "R337",
+                "R213",
+                "R175"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "HRAS",
+              "tumours": 19,
+              "share": 0.2235,
+              "residues": [
+                "Q61",
+                "G13"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "CTNNB1",
+              "tumours": 14,
+              "share": 0.1647,
+              "residues": [
+                "S45",
+                "G34",
+                "23-71"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "EPAS1",
+              "tumours": 6,
+              "share": 0.0706,
+              "residues": [
+                "P531",
+                "Y532"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "RET",
+              "tumours": 4,
+              "share": 0.0471,
+              "residues": [
+                "M918"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "INPPL1",
+              "tumours": 4,
+              "share": 0.0471,
+              "residues": [
+                "A1185"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "BRAF",
+              "tumours": 2,
+              "share": 0.0235,
+              "residues": [
+                "G469",
+                "D594"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "FGFR1",
+              "tumours": 2,
+              "share": 0.0235,
+              "residues": [
+                "N577"
+              ],
+              "featured": true
+            }
+          ]
+        },
+        {
+          "id": "bone",
+          "name": "Bone",
+          "tissue": "bone",
+          "blurb": "Primary cancers of bone, which are rare and most often affect younger people.",
+          "mutations": 50,
+          "genes": [
+            {
+              "gene": "TP53",
+              "tumours": 23,
+              "share": 0.46,
+              "residues": [
+                "R273",
+                "V173",
+                "C176"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "IDH1",
+              "tumours": 6,
+              "share": 0.12,
+              "residues": [
+                "R132"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "PIK3CA",
+              "tumours": 4,
+              "share": 0.08,
+              "residues": [
+                "E726",
+                "R108",
+                "C901"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "EZH2",
+              "tumours": 3,
+              "share": 0.06,
+              "residues": [
+                "Y646"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "SMARCA4",
+              "tumours": 3,
+              "share": 0.06,
+              "residues": [
+                "T910",
+                "R1243"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "STAG2",
+              "tumours": 2,
+              "share": 0.04,
+              "residues": [
+                "R216"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "NRAS",
+              "tumours": 1,
+              "share": 0.02,
+              "residues": [
+                "Q61"
+              ],
+              "featured": true
+            },
+            {
+              "gene": "KRAS",
+              "tumours": 1,
+              "share": 0.02,
+              "residues": [
+                "G12"
+              ],
+              "featured": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

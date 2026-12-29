@@ -14,15 +14,46 @@ import requests  # noqa: E402
 
 from cancer_tool import pipeline  # noqa: E402
 
-# Aligned with the 27-gene benchmark panel (benchmark/gold_standard.json) so the
-# featured static set is exactly the set the Target Priority Score is validated on.
+# Every gene the cancer browser can land on (the top genes per cancer type in
+# data/cancers.json), plus the benchmark panel (benchmark/gold_standard.json).
+# Keep in step with scripts/build_cancers.py: a gene listed there but missing
+# here loads live in the page instead of fully precomputed.
 FEATURED_GENES = [
     "TP53", "KRAS", "BRAF", "KIT", "FLT3", "IDH2", "PTEN", "EGFR", "NRAS", "PIK3CA",
     "HRAS", "IDH1", "AKT1", "CTNNB1", "FBXW7", "ERBB2", "GNAQ", "GNA11", "ESR1",
     "SF3B1", "MAP2K1", "RAC1", "SMAD4", "SPOP", "RHOA", "U2AF1", "POLE",
+    "APC", "AR", "BCL2", "CARD11", "CASP8", "CDH1", "CDKN2A", "CIC", "CREBBP",
+    "CYSLTR2", "DNMT3A", "EIF1AX", "EPAS1", "ERBB3", "ERCC2", "EZH2", "FGFR1",
+    "FGFR3", "FOXA1", "FOXL2", "GNAS", "GTF2I", "INPPL1", "MED12", "MET", "MTOR",
+    "MYD88", "NFE2L2", "PBRM1", "PDGFRA", "PIK3R1", "PIM1", "PPP2R1A", "PTPN11",
+    "RB1", "RET", "RHEB", "SMARCA4", "SRSF2", "STAG2", "STK11", "VHL",
 ]
+
 TOP_N = pipeline.DEFAULT_TOP_N
 DATA_DIR = ROOT / "data"
+
+
+class CachingSession(requests.Session):
+    """A session that remembers GET bodies for the big shared datasets.
+
+    cancerhotspots.org serves one ~2 MB file for every gene (per-gene paths
+    404), so without this the run downloads it once per gene.
+    """
+
+    _SHARED = ("cancerhotspots.org",)
+
+    def __init__(self) -> None:
+        super().__init__()
+        self._cache: dict[str, requests.Response] = {}
+
+    def get(self, url, **kwargs):  # type: ignore[override]
+        shared = any(host in url for host in self._SHARED)
+        if shared and url in self._cache:
+            return self._cache[url]
+        resp = super().get(url, **kwargs)
+        if shared and resp.ok:
+            self._cache[url] = resp
+        return resp
 
 
 def build_gene(gene: str, session: requests.Session) -> dict | None:
@@ -39,9 +70,11 @@ def build_gene(gene: str, session: requests.Session) -> dict | None:
 
 
 def main(argv: list[str]) -> int:
-    genes = [g.upper() for g in argv[1:]] or FEATURED_GENES
+    args = [a for a in argv[1:] if not a.startswith("-")]
+    flags = {a for a in argv[1:] if a.startswith("-")}
+    genes = [g.upper() for g in args] or FEATURED_GENES
     DATA_DIR.mkdir(exist_ok=True)
-    session = requests.Session()
+    session = CachingSession()
     session.headers.update({"User-Agent": "cancer-protein-explorer-precompute"})
 
     index = []
@@ -65,10 +98,22 @@ def main(argv: list[str]) -> int:
             f"({time.time() - start:.1f}s) → {out.relative_to(ROOT)}"
         )
 
-    (DATA_DIR / "index.json").write_text(
+    index_path = DATA_DIR / "index.json"
+    if len(genes) < len(FEATURED_GENES) and index_path.exists():
+        # Partial run: keep the entries for genes that were not rebuilt.
+        rebuilt = {e["gene"] for e in index}
+        previous = json.loads(index_path.read_text()).get("genes", [])
+        index = index + [e for e in previous if e["gene"] not in rebuilt]
+        order = {g: i for i, g in enumerate(FEATURED_GENES)}
+        index.sort(key=lambda e: order.get(e["gene"], len(order)))
+    index_path.write_text(
         json.dumps({"genes": index, "generated": date.today().isoformat()}, indent=2)
     )
     print(f"\nWrote {len(index)} gene file(s) to {DATA_DIR.relative_to(ROOT)}/")
+
+    if "--no-embed" in flags:
+        print("Skipping the HTML embed (--no-embed); run scripts/embed_data.py when ready.")
+        return 0
 
     # Mirror data/ into the self-contained HTML so `open cancer-explorer.html`
     # (file://, no server) gets the full precomputed experience.

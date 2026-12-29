@@ -9,7 +9,9 @@ import pytest
 from cancer_tool.scoring import DEFAULT_WEIGHTS
 
 DATA = Path(__file__).resolve().parent.parent / "data"
-GENE_FILES = sorted(p for p in DATA.glob("*.json") if p.name != "index.json")
+# index.json and cancers.json are sidecars, not per-gene analysis payloads.
+SIDECARS = {"index.json", "cancers.json"}
+GENE_FILES = sorted(p for p in DATA.glob("*.json") if p.name not in SIDECARS)
 AXES = ("recurrence", "pathogenicity", "druggability")
 
 

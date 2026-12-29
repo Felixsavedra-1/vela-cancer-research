@@ -5,14 +5,14 @@
   "length": 189,
   "provenance": {
     "tool_version": "0.3.0",
-    "git_commit": "a8db9fa",
+    "git_commit": "a143eca",
     "packages": {
       "prody": "2.6.1",
-      "numpy": "1.26.4",
+      "numpy": "2.4.6",
       "scipy": "1.17.1"
     },
     "alphafold_model": "v6",
-    "fetched": "2026-07-06",
+    "fetched": "2026-12-28",
     "sources": [
       "UniProt",
       "AlphaFold DB",
@@ -788,15 +788,11 @@
     "top_diseases": [
       {
         "name": "Costello syndrome",
-        "score": 0.884
+        "score": 0.883
       },
       {
         "name": "linear nevus sebaceous syndrome",
         "score": 0.763
-      },
-      {
-        "name": "Linear nevus sebaceus syndrome",
-        "score": 0.753
       },
       {
         "name": "urinary bladder cancer",
@@ -805,6 +801,10 @@
       {
         "name": "nevus, epidermal",
         "score": 0.719
+      },
+      {
+        "name": "urinary bladder carcinoma",
+        "score": 0.688
       }
     ]
   }

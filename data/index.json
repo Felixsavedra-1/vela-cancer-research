@@ -134,7 +134,212 @@
       "gene": "POLE",
       "name": "DNA polymerase epsilon catalytic subunit A",
       "top": "P286"
+    },
+    {
+      "gene": "AR",
+      "name": "Androgen receptor",
+      "top": "H875"
+    },
+    {
+      "gene": "BCL2",
+      "name": "Apoptosis regulator Bcl-2",
+      "top": "K22"
+    },
+    {
+      "gene": "CARD11",
+      "name": "Caspase recruitment domain-containing protein 11",
+      "top": "K215"
+    },
+    {
+      "gene": "CASP8",
+      "name": "Caspase-8",
+      "top": "R292"
+    },
+    {
+      "gene": "CDH1",
+      "name": "Cadherin-1",
+      "top": "D254"
+    },
+    {
+      "gene": "CDKN2A",
+      "name": "Cyclin-dependent kinase inhibitor 2A",
+      "top": "R80"
+    },
+    {
+      "gene": "CIC",
+      "name": "Protein capicua homolog",
+      "top": "R215"
+    },
+    {
+      "gene": "CREBBP",
+      "name": "Histone lysine acetyltransferase CREBBP",
+      "top": "R1446"
+    },
+    {
+      "gene": "CYSLTR2",
+      "name": "Cysteinyl leukotriene receptor 2",
+      "top": "L129"
+    },
+    {
+      "gene": "DNMT3A",
+      "name": "DNA (cytosine-5)-methyltransferase 3A",
+      "top": "R882"
+    },
+    {
+      "gene": "EIF1AX",
+      "name": "Eukaryotic translation initiation factor 1A, X-chromosomal",
+      "top": "R13"
+    },
+    {
+      "gene": "EPAS1",
+      "name": "Endothelial PAS domain-containing protein 1",
+      "top": "P531"
+    },
+    {
+      "gene": "ERBB3",
+      "name": "Receptor tyrosine-protein kinase erbB-3",
+      "top": "D297"
+    },
+    {
+      "gene": "ERCC2",
+      "name": "General transcription and DNA repair factor IIH helicase subunit XPD",
+      "top": "N238"
+    },
+    {
+      "gene": "EZH2",
+      "name": "Histone-lysine N-methyltransferase EZH2",
+      "top": "Y646"
+    },
+    {
+      "gene": "FGFR1",
+      "name": "Fibroblast growth factor receptor 1",
+      "top": "N577"
+    },
+    {
+      "gene": "FGFR3",
+      "name": "Fibroblast growth factor receptor 3",
+      "top": "S249"
+    },
+    {
+      "gene": "FOXA1",
+      "name": "Hepatocyte nuclear factor 3-alpha",
+      "top": "F266"
+    },
+    {
+      "gene": "FOXL2",
+      "name": "Forkhead box protein L2",
+      "top": "C134"
+    },
+    {
+      "gene": "GNAS",
+      "name": "Protein ALEX",
+      "top": "R201"
+    },
+    {
+      "gene": "GTF2I",
+      "name": "General transcription factor II-I",
+      "top": "L424"
+    },
+    {
+      "gene": "INPPL1",
+      "name": "Phosphatidylinositol 3,4,5-trisphosphate 5-phosphatase 2",
+      "top": "R70"
+    },
+    {
+      "gene": "MED12",
+      "name": "Mediator of RNA polymerase II transcription subunit 12",
+      "top": "G44"
+    },
+    {
+      "gene": "MET",
+      "name": "Hepatocyte growth factor receptor",
+      "top": "X1010"
+    },
+    {
+      "gene": "MTOR",
+      "name": "Serine/threonine-protein kinase mTOR",
+      "top": "S2215"
+    },
+    {
+      "gene": "MYD88",
+      "name": "Myeloid differentiation primary response protein MyD88",
+      "top": "L265"
+    },
+    {
+      "gene": "NFE2L2",
+      "name": "Nuclear factor erythroid 2-related factor 2",
+      "top": "R34"
+    },
+    {
+      "gene": "PBRM1",
+      "name": "Protein polybromo-1",
+      "top": "R1160"
+    },
+    {
+      "gene": "PDGFRA",
+      "name": "Platelet-derived growth factor receptor alpha",
+      "top": "D842"
+    },
+    {
+      "gene": "PIK3R1",
+      "name": "Phosphatidylinositol 3-kinase regulatory subunit alpha",
+      "top": "558-582"
+    },
+    {
+      "gene": "PIM1",
+      "name": "Serine/threonine-protein kinase pim-1",
+      "top": "S97"
+    },
+    {
+      "gene": "PPP2R1A",
+      "name": "Serine/threonine-protein phosphatase 2A 65 kDa regulatory subunit A alpha isoform",
+      "top": "R183"
+    },
+    {
+      "gene": "PTPN11",
+      "name": "Tyrosine-protein phosphatase non-receptor type 11",
+      "top": "A72"
+    },
+    {
+      "gene": "RB1",
+      "name": "Retinoblastoma-associated protein",
+      "top": "R467"
+    },
+    {
+      "gene": "RET",
+      "name": "Proto-oncogene tyrosine-protein kinase receptor Ret",
+      "top": "M918"
+    },
+    {
+      "gene": "RHEB",
+      "name": "GTP-binding protein Rheb",
+      "top": "Y35"
+    },
+    {
+      "gene": "SMARCA4",
+      "name": "SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 4",
+      "top": "T910"
+    },
+    {
+      "gene": "SRSF2",
+      "name": "Serine/arginine-rich splicing factor 2",
+      "top": "P95"
+    },
+    {
+      "gene": "STAG2",
+      "name": "Cohesin subunit SA-2",
+      "top": "R216"
+    },
+    {
+      "gene": "STK11",
+      "name": "Serine/threonine-protein kinase STK11",
+      "top": "D194"
+    },
+    {
+      "gene": "VHL",
+      "name": "von Hippel-Lindau disease tumor suppressor",
+      "top": "S65"
     }
   ],
-  "generated": "2026-07-06"
+  "generated": "2026-12-28"
 }

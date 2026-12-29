@@ -5,14 +5,14 @@
   "length": 1068,
   "provenance": {
     "tool_version": "0.3.0",
-    "git_commit": "a8db9fa",
+    "git_commit": "a143eca",
     "packages": {
       "prody": "2.6.1",
-      "numpy": "1.26.4",
+      "numpy": "2.4.6",
       "scipy": "1.17.1"
     },
     "alphafold_model": "v6",
-    "fetched": "2026-07-06",
+    "fetched": "2026-12-28",
     "sources": [
       "UniProt",
       "AlphaFold DB",
@@ -4012,12 +4012,8 @@
         "score": 0.849
       },
       {
-        "name": "CLOVE syndrome",
-        "score": 0.795
-      },
-      {
         "name": "CLOVES syndrome",
-        "score": 0.789
+        "score": 0.795
       },
       {
         "name": "PIK3CA-related overgrowth spectrum",
@@ -4025,6 +4021,10 @@
       },
       {
         "name": "breast cancer",
+        "score": 0.754
+      },
+      {
+        "name": "Cowden syndrome 5",
         "score": 0.754
       }
     ]

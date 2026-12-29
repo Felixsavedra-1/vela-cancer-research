@@ -5,14 +5,14 @@
   "length": 359,
   "provenance": {
     "tool_version": "0.3.0",
-    "git_commit": "a8db9fa",
+    "git_commit": "a143eca",
     "packages": {
       "prody": "2.6.1",
-      "numpy": "1.26.4",
+      "numpy": "2.4.6",
       "scipy": "1.17.1"
     },
     "alphafold_model": "v6",
-    "fetched": "2026-07-06",
+    "fetched": "2026-12-28",
     "sources": [
       "UniProt",
       "AlphaFold DB",
@@ -1326,16 +1326,12 @@
     ],
     "top_diseases": [
       {
-        "name": "Familial isolated hypoparathyroidism",
-        "score": 0.755
+        "name": "familial hypoparathyroidism",
+        "score": 0.754
       },
       {
         "name": "familial hypocalciuric hypercalcemia 2",
-        "score": 0.709
-      },
-      {
-        "name": "Familial hypocalciuric hypercalcemia type 2",
-        "score": 0.663
+        "score": 0.736
       },
       {
         "name": "autosomal dominant hypocalcemia",
@@ -1344,6 +1340,10 @@
       {
         "name": "congenital hemangioma",
         "score": 0.494
+      },
+      {
+        "name": "uveal melanoma",
+        "score": 0.469
       }
     ]
   }

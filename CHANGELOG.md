@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.4.0
+
+A front door for people who know a cancer but not a gene, and a calmer page around the fold.
+
+- **Browse by cancer.** A region and cancer-type picker at the top of the page, built from
+  `data/cancers.json`: 10 body regions, 26 cancer types, each listing the genes most often mutated
+  in that tissue with their tumour counts and signature residues. Clicking a gene opens its fold.
+- **Two kinds of number, kept apart.** Gene counts come from the cancerhotspots cohort; worldwide
+  cases and deaths come from GLOBOCAN (IARC) and are cited per figure. The page says which is
+  which, and the glossary explains the difference.
+- **Full coverage for what the browser lists.** The precomputed set grows from 27 to 69 genes, so
+  a cancer type lands on a fully analysed protein rather than a live-only one.
+- **Plain-English card for every gene**, written from each gene's UniProt function entry.
+- **Calmer shell.** The CRT scanline overlay, the title glitch, the clock and the boot log are
+  gone. The fold is the centre of the page, colour mode is a segmented control on the stage, and
+  the secondary tools sit in a right rail that remembers what the reader opened.
+- **New story**: FLT3 in acute myeloid leukemia, covering the ITD, D835 and drug resistance.
+- Shareable links now carry the cancer as well as the gene: `?region=blood&type=leukemia`.
+- `scripts/precompute.py` caches the shared hotspot download across genes, takes `--no-embed`, and
+  keeps the index intact on partial runs; very large proteins skip the structural stages
+  (`pipeline.MAX_STRUCTURAL_RESIDUES`).
+
 ## 0.3.0
 
 Credibility and reproducibility hardening.

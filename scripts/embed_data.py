@@ -19,16 +19,22 @@ END = "<!-- PRECOMPUTED:END -->"
 APP_SCRIPT = "\n<script>\n"
 
 
+SIDECARS = ("index.json", "cancers.json")
+
+
 def build_payload() -> dict:
-    """Collect data/index.json + every data/{GENE}.json into one embeddable object."""
+    """Collect data/index.json, data/cancers.json and every data/{GENE}.json
+    into one embeddable object."""
     genes: dict[str, dict] = {}
     for path in sorted(DATA_DIR.glob("*.json")):
-        if path.name == "index.json":
+        if path.name in SIDECARS:
             continue
         genes[path.stem.upper()] = json.loads(path.read_text())
     index_path = DATA_DIR / "index.json"
     index = json.loads(index_path.read_text()) if index_path.exists() else {"genes": []}
-    return {"index": index, "genes": genes}
+    cancers_path = DATA_DIR / "cancers.json"
+    cancers = json.loads(cancers_path.read_text()) if cancers_path.exists() else {"regions": []}
+    return {"index": index, "genes": genes, "cancers": cancers}
 
 
 def render_block(payload: dict) -> str:
@@ -60,9 +66,10 @@ def main() -> int:
     html = HTML.read_text()
     HTML.write_text(embed(html, block))
     kb = len(block) / 1024
+    regions = len(payload["cancers"].get("regions", []))
     print(
-        f"Embedded {len(payload['genes'])} gene(s) + index into "
-        f"{HTML.relative_to(ROOT)} ({kb:.0f} KB block)"
+        f"Embedded {len(payload['genes'])} gene(s), {regions} cancer region(s) and the index "
+        f"into {HTML.relative_to(ROOT)} ({kb:.0f} KB block)"
     )
     return 0
 

@@ -5,14 +5,14 @@
   "length": 993,
   "provenance": {
     "tool_version": "0.3.0",
-    "git_commit": "a8db9fa",
+    "git_commit": "a143eca",
     "packages": {
       "prody": "2.6.1",
-      "numpy": "1.26.4",
+      "numpy": "2.4.6",
       "scipy": "1.17.1"
     },
     "alphafold_model": "v6",
-    "fetched": "2026-07-06",
+    "fetched": "2026-12-28",
     "sources": [
       "UniProt",
       "AlphaFold DB",
@@ -3528,23 +3528,23 @@
     "top_diseases": [
       {
         "name": "acute myeloid leukemia",
-        "score": 0.835
+        "score": 0.834
       },
       {
         "name": "hepatocellular carcinoma",
-        "score": 0.667
+        "score": 0.665
       },
       {
         "name": "gastrointestinal stromal tumor",
         "score": 0.652
       },
       {
-        "name": "neoplasm",
-        "score": 0.647
-      },
-      {
         "name": "renal cell carcinoma",
         "score": 0.642
+      },
+      {
+        "name": "neoplasm",
+        "score": 0.64
       }
     ]
   }

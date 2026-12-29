@@ -30,8 +30,11 @@ def test_known_drivers_rank_at_top(gene, expected):
     assert drivers <= top, f"{gene}: expected {drivers} within top {top_n}, got {top}"
 
 
-@pytest.mark.parametrize("path", sorted(DATA_DIR.glob("*.json")))
+# index.json and cancers.json are sidecars, not per-gene analysis payloads.
+SIDECARS = {"index.json", "cancers.json"}
+GENE_FILES = sorted(p for p in DATA_DIR.glob("*.json") if p.name not in SIDECARS)
+
+
+@pytest.mark.parametrize("path", GENE_FILES, ids=lambda p: p.stem)
 def test_committed_data_matches_schema(path):
-    if path.name == "index.json":
-        return
     validate_payload(json.loads(path.read_text()))

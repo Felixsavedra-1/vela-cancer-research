@@ -5,14 +5,14 @@
   "length": 707,
   "provenance": {
     "tool_version": "0.3.0",
-    "git_commit": "a8db9fa",
+    "git_commit": "a143eca",
     "packages": {
       "prody": "2.6.1",
-      "numpy": "1.26.4",
+      "numpy": "2.4.6",
       "scipy": "1.17.1"
     },
     "alphafold_model": "v6",
-    "fetched": "2026-07-06",
+    "fetched": "2026-12-28",
     "sources": [
       "UniProt",
       "AlphaFold DB",
@@ -2771,7 +2771,7 @@
     "top_diseases": [
       {
         "name": "developmental delay, hypotonia, and impaired language",
-        "score": 0.742
+        "score": 0.744
       },
       {
         "name": "colorectal adenocarcinoma",
@@ -2787,7 +2787,7 @@
       },
       {
         "name": "colon adenocarcinoma",
-        "score": 0.487
+        "score": 0.486
       }
     ]
   }

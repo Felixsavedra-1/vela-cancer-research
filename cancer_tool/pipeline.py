@@ -29,6 +29,11 @@ from cancer_tool import (
 )
 
 DEFAULT_TOP_N = 30
+# Above this many residues the ENM/NMA and pocket-grid stages cost minutes and
+# gigabytes, and the AlphaFold model is mostly low-confidence linker anyway, so
+# they are skipped. The payload stays valid: both stages already degrade to
+# ``dynamics: null`` / ``pockets: []`` and the page handles that.
+MAX_STRUCTURAL_RESIDUES = 3000
 SOURCES = ["UniProt", "AlphaFold DB", "AlphaMissense", "cancerhotspots.org", "Open Targets"]
 
 # Packages that determine the numerical output, pinned in provenance so a
@@ -88,14 +93,15 @@ def analyze_gene(
 
     hotspots = mutations.fetch_hotspots(gene, session=session)
     pathos = pathogenicity.fetch_alphamissense(protein["accession"], session=session)
+    oversized = protein["length"] > MAX_STRUCTURAL_RESIDUES
     try:
-        dyn = dynamics.compute_dynamics(pdb)
+        dyn = None if oversized else dynamics.compute_dynamics(pdb)
     except dynamics.DynamicsError:
         dyn = None
     # Like dynamics, pocket detection must degrade to nothing rather than break
     # the ranking (missing ProDy/scipy or an unparseable structure raise here).
     try:
-        pocket_list = pockets.detect_pockets(pdb)
+        pocket_list = [] if oversized else pockets.detect_pockets(pdb)
     except Exception:
         pocket_list = []
     rows = scoring.score_residues(hotspots, pathos, dyn, pocket_list, protein["sequence"])

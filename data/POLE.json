@@ -5,14 +5,14 @@
   "length": 2286,
   "provenance": {
     "tool_version": "0.3.0",
-    "git_commit": "a8db9fa",
+    "git_commit": "a143eca",
     "packages": {
       "prody": "2.6.1",
-      "numpy": "1.26.4",
+      "numpy": "2.4.6",
       "scipy": "1.17.1"
     },
     "alphafold_model": "v6",
-    "fetched": "2026-07-06",
+    "fetched": "2026-12-28",
     "sources": [
       "UniProt",
       "AlphaFold DB",
@@ -8351,23 +8351,23 @@
     "top_diseases": [
       {
         "name": "colorectal cancer, susceptibility to, 12",
-        "score": 0.738
+        "score": 0.739
       },
       {
         "name": "intrauterine growth retardation, metaphyseal dysplasia, adrenal hypoplasia congenita, genital anomalies, and immunodeficiency",
         "score": 0.735
       },
       {
-        "name": "Facial dysmorphism - immunodeficiency - livedo - short stature",
-        "score": 0.73
-      },
-      {
         "name": "facial dysmorphism-immunodeficiency-livedo-short stature syndrome",
-        "score": 0.707
+        "score": 0.732
       },
       {
         "name": "non-small cell lung carcinoma",
         "score": 0.668
+      },
+      {
+        "name": "B-cell chronic lymphocytic leukemia",
+        "score": 0.66
       }
     ]
   }
